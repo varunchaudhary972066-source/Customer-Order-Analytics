@@ -1,0 +1,24 @@
+Key Business Insights
+
+• Identified top-spending customers using DENSE_RANK() and ROW_NUMBER() window functions.
+
+• Analyzed customer spending patterns across different cities to determine regional revenue leaders.
+
+• Evaluated payment behavior by comparing UPI, Card, and Cash transactions.
+
+• Detected high-value customers whose total spending exceeded the average order value.
+
+• Identified customers with multiple purchases to understand repeat buying behavior.
+
+• Generated customer-wise cumulative spending reports to track purchasing trends over time.
+
+• Ranked customers within each city to identify local top performers and second-highest spenders.
+
+• Extracted latest and highest-value orders for each customer using advanced window functions.
+
+• Analyzed successful vs pending payments to monitor transaction performance.
+
+• Compared customer revenue contribution across locations for targeted business decisions.
+
+Tools & Concepts Used:
+SQL, Joins, Subqueries, Aggregate Functions, GROUP BY, HAVING, UNION, Window Functions (ROW_NUMBER, DENSE_RANK), Data Analysis
